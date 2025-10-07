@@ -217,7 +217,7 @@ select {
   font-weight: 200;
 }
 .hero-left p {
-  font-size: 14px;
+  font-size: 13px;
   color: #00000081;
 }
 .bottom-hero-buttons {
@@ -252,7 +252,8 @@ select {
   border: none;
 }
 .hero-bottom p {
-  font-weight: 900;
+  font-weight: 500;
+  font-size: 13px;
   color: #000;
 }
 .search-box-hero {
@@ -492,6 +493,8 @@ footer {
     width: 100%;
     justify-content: center;
     align-items: center;
+    text-align: center;
+    padding: 10px;
   }
   .hero-right {
     width: 100%;
@@ -507,6 +510,24 @@ footer {
     flex-wrap: nowrap;
     display: flex;
   }
+  .hero-bottom {
+    width: 100%;
+  }
+  .hero-bottom button {
+    font-size: 2vw;
+  }
+  .bottom-btn {
+    width: 100%;
+    font-size: 13px;
+    padding: 20px;
+  }
+  .bottom-btn button {
+    font-size: 13px;
+  }
+  .bottom-bar form {
+    display: none;
+  }
+
   footer {
     flex-direction: column;
     justify-content: center;
