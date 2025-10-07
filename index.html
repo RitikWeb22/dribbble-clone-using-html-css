@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dribble.com clone</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="main">
+      <!-- navbar -->
+      <div id="nav">
+        <div class="left">
+          <div class="logo">
+            <img src="logo.svg" alt="" />
+          </div>
+          <div class="search-box">
+            <form>
+              <input type="text" placeholder="What your looking for? " />
+
+              <select name="shot" id="shot">
+                <div class="options">
+                  <option value="shot">Shot</option>
+                  <option value="Designer">Designer</option>
+                  <option value="services">Services</option>
+                </div>
+              </select>
+            </form>
+            <div class="seach-icon"><i class="ri-search-line"></i></div>
+          </div>
+          <ul class="menu">
+            <li class="nav-drop">
+              <a href="#">Explore <i class="ri-arrow-drop-down-fill"></i></a>
+              <ul class="drop-down-item">
+                <li>
+                  <a href="#"><i class="ri-group-line"></i> Following</a>
+                </li>
+                <li>
+                  <a href="#"><i class="ri-line-chart-line"></i>Popular</a>
+                </li>
+                <li>
+                  <a href="#"
+                    ><i class="ri-gemini-line"></i>Popular New and Noteworthy</a
+                  >
+                </li>
+                <hr />
+                <li><a href="#">Product Design</a></li>
+                <li><a href="#">Web Design</a></li>
+                <li><a href="#">Animation</a></li>
+                <li><a href="#">Branding</a></li>
+                <li><a href="#">Illustration</a></li>
+                <li><a href="#">Mobile</a></li>
+                <li><a href="#">Typography</a></li>
+                <li><a href="#">Print</a></li>
+              </ul>
+            </li>
+            <li class="nav-drop">
+              <a href="#"
+                >Find Talent <i class="ri-arrow-drop-down-fill"></i
+              ></a>
+              <ul class="drop-down-item">
+                <li>
+                  <a href="#"
+                    ><i class="ri-sparkling-2-line"></i> Get Matched Now</a
+                  >
+                </li>
+
+                <li>
+                  <a href="#"><i class="ri-search-line"></i>Browse Profiles</a>
+                </li>
+                <li>
+                  <a href="#"
+                    ><i class="ri-price-tag-3-line"></i>Purchase Services</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><i class="ri-customer-service-line"></i>Hire Fractional
+                    Talent</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><i class="ri-file-text-line"></i>Post a Full-Time Job</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-drop">
+              <a href="#">Get Hired <i class="ri-arrow-drop-down-fill"></i></a>
+              <ul class="drop-down-item">
+                <li>
+                  <a href="#"
+                    ><i class="ri-rocket-line"></i>Upgrade to
+                    <span>Pro</span></a
+                  >
+                </li>
+                <li>
+                  <a href="#"><i class="ri-megaphone-line"></i>Advertise</a>
+                </li>
+                <li>
+                  <a href="#"
+                    ><i class="ri-shopping-bag-line"></i>Full-Time Jobs</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="right">
+          <div id="message">
+            <i class="ri-message-2-line"></i>
+            <div class="inner-message">
+              <h2>Your Messages</h2>
+              <hr />
+              <p>You have no messages</p>
+              <hr />
+              <button>View All Messages</button>
+            </div>
+          </div>
+          <div class="notications">
+            <i class="ri-notification-line"></i>
+          </div>
+          <div class="userprofile"></div>
+        </div>
+      </div>
+      <!-- hero section -->
+      <div class="hero">
+        <div class="hero-left">
+          <h1>Discover the World’s Top Designers</h1>
+          <p>
+            Explore work from the most talented and accomplished designers ready
+            to take on your next project.
+          </p>
+          <div class="bottom-hero-buttons">
+            <button class="one">shots</button>
+            <button class="one">Designer</button>
+            <button class="one">Services</button>
+          </div>
+          <div class="search-box search-box-hero">
+            <form>
+              <input type="text" placeholder="What your looking for? " />
+            </form>
+            <div class="seach-icon"><i class="ri-search-line"></i></div>
+          </div>
+          <div class="hero-bottom">
+            <p>Popular:</p>
+            <button class="one">dashboard</button>
+            <button class="one">landing page</button>
+            <button class="one">e-commerce</button>
+            <button class="one">logo</button>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="right-hero-video">
+            <video
+              src="https://cdn.dribbble.com/uploads/65454/original/3d47c346ad505c96ef0d2987ea972e76.mp4?1757355803"
+              muted
+              autoplay
+              loop
+            ></video>
+          </div>
+        </div>
+      </div>
+      <!-- bottom-bar -->
+      <div class="bottom-bar">
+        <form>
+          <select name="Popular">
+            <option value="Popular">Popular</option>
+            <option value="Popular">New and Noteworthy</option>
+          </select>
+        </form>
+        <div class="bottom-btn">
+          <button>Discover</button>
+          <button>Animation</button>
+          <button>Branding</button>
+          <button>Illustration</button>
+          <button>Mobile</button>
+          <button>Print</button>
+          <button>Product Design</button>
+          <button>Typography</button>
+          <button>Web Design</button>
+        </div>
+        <form>
+          <select name="Popular">
+            <option value="Popular">Filters</option>
+            <option value="Popular">Tags</option>
+            <option value="Popular">Color</option>
+            <option value="Popular">Timeframe</option>
+          </select>
+        </form>
+      </div>
+      <!-- container -->
+      <div class="container">
+        <div class="box1">
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45194000/file/85b1c7efb327978726c57af6d44424be.jpg?format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45187325/file/485b1d198fec97840b1194970c7c886f.png?format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45199668/file/b97e984933b4beda25a050387beeeeed.png?format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45161817/file/still-0326405dca0f6b2d24544117171db8d1.png?format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45110207/file/d61a737bf28c7e854e858c6e7fdc3660.png?format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45190198/file/3ea0e27800dfe45789827b401c1a60c5.png?format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45189843/file/still-6b4959fb092a0f89a959bb807c81c37d.png?format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45193007/file/fa850c96c0e64ff10ab3caf6caa3e846.png?crop=0x0-3201x2401&format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+          <div class="card1">
+            <img
+              src="https://cdn.dribbble.com/userupload/45110207/file/d61a737bf28c7e854e858c6e7fdc3660.png?format=webp&resize=640x480&vertical=center"
+              alt=""
+            />
+            <div class="bottom">
+              <h4>Christopher</h4>
+              <div class="icon">
+                <i class="ri-bookmark-line"></i>
+                <i class="ri-heart-3-line"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contiues">
+          <button>continue</button>
+        </div>
+      </div>
+    </div>
+    <!-- footer -->
+    <footer>
+      <div class="footer-lft">
+        <div class="logo">
+          <img src="logo.svg" alt="" />
+        </div>
+        <div class="footer-btn-text">
+          <p>&copy;2025 Build by Ritik</p>
+          <a href="#">Terms</a>
+          <a href="#">Policy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+      <div class="footer-btn-right">
+        <i class="ri-twitter-x-line"></i>
+        <i class="ri-linkedin-line"></i>
+        <i class="ri-instagram-line"></i>
+      </div>
+    </footer>
+  </body>
+</html>
